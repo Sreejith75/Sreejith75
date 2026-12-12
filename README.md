@@ -83,13 +83,18 @@ A new problem makes me curious. I split it into small pieces, decide what matter
 
 ---
 
-## Start here
+## Public repos
 
 <div align="center">
 
 <a href="https://github.com/Sreejith75/portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sreejith75&repo=portfolio&theme=github_dark&title_color=2dd4bf&icon_color=2dd4bf&border_color=243040" /></a>
+<a href="https://github.com/Sreejith75/findbook"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sreejith75&repo=findbook&theme=github_dark&title_color=2dd4bf&icon_color=2dd4bf&border_color=243040" /></a>
+<a href="https://github.com/Sreejith75/Number-Plate-Detector"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sreejith75&repo=Number-Plate-Detector&theme=github_dark&title_color=2dd4bf&icon_color=2dd4bf&border_color=243040" /></a>
+<a href="https://github.com/Sreejith75/studio-de-mind"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sreejith75&repo=studio-de-mind&theme=github_dark&title_color=2dd4bf&icon_color=2dd4bf&border_color=243040" /></a>
 
 </div>
+
+<sub>Most of my client and company work lives in private repositories.</sub>
 
 ---
 
