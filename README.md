@@ -83,14 +83,11 @@ A new problem makes me curious. I split it into small pieces, decide what matter
 
 ---
 
-## Public repos worth a look
+## Start here
 
 <div align="center">
 
 <a href="https://github.com/Sreejith75/portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sreejith75&repo=portfolio&theme=github_dark&title_color=2dd4bf&icon_color=2dd4bf&border_color=243040" /></a>
-<a href="https://github.com/Sreejith75/ai-code-reviewer-agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sreejith75&repo=ai-code-reviewer-agent&theme=github_dark&title_color=2dd4bf&icon_color=2dd4bf&border_color=243040" /></a>
-<a href="https://github.com/Sreejith75/ai-integrated-pcf-gallary"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sreejith75&repo=ai-integrated-pcf-gallary&theme=github_dark&title_color=2dd4bf&icon_color=2dd4bf&border_color=243040" /></a>
-<a href="https://github.com/Sreejith75/treasure-hunt-game"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sreejith75&repo=treasure-hunt-game&theme=github_dark&title_color=2dd4bf&icon_color=2dd4bf&border_color=243040" /></a>
 
 </div>
 
